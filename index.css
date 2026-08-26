@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Karla, sans-serif;
+
+}
+
+
+#container {
+    background-color: #1F2937;
+    min-width: 400px;
+    min-height: 250px;
+    margin: 0 auto;
+    padding: 80px 40px;
+    align-items: center;
+    align-content: center;
+
+}
+
+.password-area {
+    display: flex;
+    flex-direction: row;
+    background-color: #1F2937;
+    justify-content: space-between;
+}
+
+.title-text{
+    padding-bottom: 40px;
+}
+
+.title {
+    color: #fff;
+    text-align: left;
+    font-size: 2rem;
+    padding: 0;
+    margin: 0;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.title-color-white {
+    color: #fff;
+}
+
+.title-color-green {
+    color: #4ADF86;
+}
+
+.subtitle {
+    color: #fff;
+    text-align: left;
+    font-size: 1rem;
+    padding: 0;
+    margin: 0;
+    font-weight: 200;
+    font-size: 1rem;
+}
+
+
+.password-space {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 185px;
+    height: 30px;
+    background-color: #273549;
+    border-radius: 5px;
+    color: #55F991;
+    font-weight: 300;
+    margin: 0;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    height: 1px;
+    background-color: #2F3E53;
+    margin: 20px 0;
+}
+
+.generate-button {
+    background-color: #10B981;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}

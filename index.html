@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <div class="title-text">
+        <h3 class="title title-color-white">Generate a</h3>
+        <h3 class="title title-color-green">random password</h3>
+        <p class="subtitle">Never use an insecure password again.</p>
+      </div>
+      <div id="password"></div>
+
+      <button class="generate-button" onclick="clickHandler()">
+        Generate Passwords
+      </button>
+      <hr />
+      <div class="password-area">
+        <div class="password-space" id="password-space1"></div>
+        <div class="password-space" id="password-space2"></div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
